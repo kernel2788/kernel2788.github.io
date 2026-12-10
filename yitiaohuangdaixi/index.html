@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄带_黄带品牌腰带_黄带生活方式配饰</title>
+<meta name="description" content="黄带，专注黄带系列腰带与配饰的品牌官网，讲述黄带的设计理念、材质工艺、日常搭配与选购保养指南，为热爱黄带风格的人提供可信参考。">
+<meta name="keywords" content="黄带,黄带品牌,黄带腰带,黄带配饰,黄带生活方式">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#c8a227;
+  --primary-dark:#8f6f14;
+  --primary-soft:#f4e8bf;
+  --ink:#23262b;
+  --ink-soft:#5a6069;
+  --line:#e2dcc9;
+  --bg:#fbf9f3;
+  --bg-alt:#f2eee1;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,38,43,.08);
+  --shadow-hover:0 16px 40px rgba(35,38,43,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{color:var(--ink-soft)}
+.section{padding:clamp(2.6rem,6vw,4.8rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--primary-dark);background:var(--primary-soft);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.section-head p{margin-top:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  background:var(--primary);color:#fff;border:2px solid var(--primary);
+  transition:.25s ease;cursor:pointer;
+}
+.btn:hover,.btn:focus-visible{background:var(--primary-dark);border-color:var(--primary-dark);transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;color:var(--primary-dark);border-color:var(--primary)}
+.btn.ghost:hover{background:var(--primary-soft);color:var(--primary-dark);border-color:var(--primary)}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(251,249,243,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;height:66px;gap:1rem}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--primary);box-shadow:0 0 0 4px var(--primary-soft)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);font-weight:500;position:relative;padding:.25rem 0;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--primary);transition:width .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary-dark)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-wrap{position:relative}
+.search-wrap input{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.5rem .95rem .5rem 2.1rem;font-size:.88rem;width:180px;
+  color:var(--ink);transition:.25s;font-family:inherit;
+}
+.search-wrap input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft);width:215px}
+.search-wrap .ico{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;color:var(--ink-soft);pointer-events:none}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--ink);
+}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu ul{display:flex;flex-direction:column;padding:.5rem 0}
+.mobile-menu a{display:block;padding:.75rem 4%;font-weight:500;color:var(--ink-soft);border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fdf7e3 0%,#f7efd4 45%,#efe4c2 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.5rem) 0;
+}
+.hero h1 span{color:var(--primary-dark)}
+.hero .lead{margin:1.1rem 0 1.6rem;font-size:1.02rem;max-width:540px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.hero-tags span{
+  font-size:.82rem;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.75);border:1px solid var(--line);color:var(--ink-soft);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(35,38,43,.78);color:#fff;
+  font-size:.8rem;padding:.45rem .9rem;border-radius:999px;letter-spacing:.06em;
+}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.35rem,3vw,1.9rem);color:var(--primary-dark);font-weight:800}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--primary)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover img{transform:scale(1.06)}
+.card-media{overflow:hidden}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem}
+.card-body p{font-size:.9rem;flex:1}
+.card-meta{font-size:.78rem;color:var(--primary-dark);letter-spacing:.05em;font-weight:600}
+
+/* story */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.story-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.story-figure img{aspect-ratio:5/4;object-fit:cover}
+.story-text h2{margin-bottom:1rem}
+.story-text p+p{margin-top:.85rem}
+.story-list{margin-top:1.4rem;display:grid;gap:.7rem}
+.story-list li{padding-left:1.6rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.story-list li::before{content:"";position:absolute;left:0;top:.6em;width:.65rem;height:.65rem;border-radius:50%;background:var(--primary)}
+
+/* filter section */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.chip:focus-visible{outline:3px solid var(--primary-soft);outline-offset:2px}
+
+/* detail list article */
+.article-row{
+  display:grid;grid-template-columns:170px 1fr;gap:1.3rem;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:.3s;align-items:center;margin-bottom:1rem;
+}
+.article-row:hover{box-shadow:var(--shadow);border-color:var(--primary)}
+.article-row img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.article-row h3{margin-bottom:.4rem;font-size:1.04rem}
+.article-row p{font-size:.9rem}
+.article-row .article-meta{margin-top:.45rem;font-size:.78rem;color:var(--primary-dark);font-weight:600}
+
+/* guide tabs */
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:1.6rem}
+.tab{
+  background:none;border:none;padding:.7rem 1.1rem;font-size:.95rem;cursor:pointer;
+  color:var(--ink-soft);font-weight:600;border-bottom:3px solid transparent;transition:.2s;font-family:inherit;
+}
+.tab:hover{color:var(--primary-dark)}
+.tab.active{color:var(--primary-dark);border-bottom-color:var(--primary)}
+.tab:focus-visible{outline:2px solid var(--primary);outline-offset:-2px;border-radius:6px}
+.tab-panel{display:none}
+.tab-panel.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.panel-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.panel-card p+p{margin-top:.75rem}
+.panel-card h3{margin-bottom:.6rem;color:var(--ink)}
+
+/* interaction bar */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);
+  background:var(--white);border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;
+  color:var(--ink-soft);cursor:pointer;transition:.22s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-1px)}
+.act-btn.active{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-dark);font-weight:600}
+.act-btn:focus-visible{outline:3px solid var(--primary-soft);outline-offset:2px}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:.98rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .plus{font-size:1.25rem;color:var(--primary);transition:transform .3s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.1rem;font-size:.92rem}
+
+/* quote banner */
+.banner{
+  background:linear-gradient(120deg,#2c2f36,#3b3f47);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,5vw,3.2rem);display:grid;grid-template-columns:1fr auto;
+  gap:1.5rem;align-items:center;
+}
+.banner h2{color:#fff}
+.banner p{color:#c9cdd4;margin-top:.7rem;max-width:640px}
+.banner .btn{background:var(--primary);border-color:var(--primary);color:#2c2f36;white-space:nowrap}
+.banner .btn:hover{background:#e0b93f;border-color:#e0b93f}
+
+/* footer */
+footer{background:var(--bg-alt);border-top:1px solid var(--line);padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.footer-grid h4{font-size:.95rem;margin-bottom:.9rem;color:var(--ink)}
+.footer-grid p{font-size:.87rem}
+.footer-grid ul li{margin-bottom:.55rem}
+.footer-grid ul a{font-size:.87rem;color:var(--ink-soft);transition:color .2s}
+.footer-grid ul a:hover{color:var(--primary-dark)}
+.footer-bottom{border-top:1px solid var(--line);padding-top:1.3rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;color:var(--ink-soft)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .story-wrap{grid-template-columns:1fr}
+  .nav-links{gap:1rem}
+  .search-wrap input{width:150px}
+  .search-wrap input:focus{width:175px}
+}
+@media (max-width:768px){
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+  .search-wrap{display:none}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article-row{grid-template-columns:1fr}
+  .article-row img{aspect-ratio:16/8}
+  .banner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  header .nav-bar{height:60px}
+  .to-top{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>黄带</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#series">黄带系列</a>
+      <a href="#craft">材质工艺</a>
+      <a href="#guide">搭配指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#journal">品牌札记</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="ico" aria-hidden="true">⌕</span>
+        <input type="search" id="siteSearch" placeholder="搜索黄带内容" aria-label="搜索黄带内容">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about">品牌理念</a></li>
+      <li><a href="#series">黄带系列</a></li>
+      <li><a href="#craft">材质工艺</a></li>
+      <li><a href="#guide">搭配指南</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#journal">品牌札记</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">黄带 · 品牌官网</span>
+        <h1>一条<span>黄带</span>，系住日常的鲜明与从容</h1>
+        <p class="lead">黄带是一个以黄带为核心表达方式的配饰品牌。我们相信，颜色是最直接的自我介绍。以温润而醒目的黄带为起点，黄带品牌把腰带、织带与随身配饰做成可被反复佩戴的日常之物，让每一次出门都有恰到好处的亮色。</p>
+        <div class="hero-tags">
+          <span>黄带腰带</span>
+          <span>黄带织带</span>
+          <span>黄带配饰</span>
+          <span>黄带穿搭</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#series" class="btn">浏览黄带系列</a>
+          <a href="#guide" class="btn ghost">查看黄带搭配指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80" alt="黄带品牌黄带腰带产品特写，暖黄色织带与金属扣件">
+        <figcaption class="hero-badge">2026 黄带秋冬限定色</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><b>12</b><span>黄带织法工艺</span></div>
+      <div class="stat"><b>36</b><span>黄带配色方案</span></div>
+      <div class="stat"><b>8 年</b><span>黄带设计积累</span></div>
+      <div class="stat"><b>20 万+</b><span>黄带用户选择</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container story-wrap">
+      <figure class="story-figure">
+        <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=800&q=80" alt="黄带品牌工作台上摆放的黄带样品与打样工具">
+      </figure>
+      <div class="story-text">
+        <span class="eyebrow">品牌理念</span>
+        <h2>为什么是黄带</h2>
+        <p>黄带不是一种张扬，而是一种清晰。它像一条界标，把衣橱里那些安静的灰、蓝、白收束起来，让整体轮廓有了一处明确的落点。黄带品牌从第一天起就只做一件事：把这条带子做到足够舒服、足够耐看、足够值得反复系上。</p>
+        <p>在设计黄带时，我们更在意它在真实生活里的表现。通勤时它要能压住西裤的挺括，周末它要能松松地搭在风衣外，旅行时它要能随手塞进背包而不变形。为此，黄带团队在织带密度、扣件重量与边缘收口上做了长期打磨。</p>
+        <ul class="story-list">
+          <li>黄带选用高密度聚酯与棉混纺织带，触感柔韧不易起毛</li>
+          <li>黄带扣件经过哑光处理，避免反光带来的廉价感</li>
+          <li>黄带边缘采用双道包边，长时间摩擦仍保持平整</li>
+          <li>黄带提供多种长度调节，适配不同身形与穿法</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section class="section" id="series" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">黄带系列</span>
+        <h2>四条主线，覆盖黄带的日常使用场景</h2>
+        <p>黄带的系列划分并不按季节堆叠，而是按使用场景归类。你可以按标签快速筛选，找到最接近自己生活节奏的那一条黄带。</p>
+      </div>
+      <div class="filter-bar" id="seriesFilter" role="tablist" aria-label="黄带系列筛选">
+        <button class="chip active" data-filter="all">全部黄带</button>
+        <button class="chip" data-filter="core">经典黄带</button>
+        <button class="chip" data-filter="urban">通勤黄带</button>
+        <button class="chip" data-filter="trip">旅行黄带</button>
+        <button class="chip" data-filter="gift">黄带礼赠</button>
+      </div>
+      <div class="grid-3" id="seriesGrid">
+        <article class="card" data-cat="core">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=700&q=80" alt="经典黄带系列黄带腰带，简洁的纯色织带款式"></div>
+          <div class="card-body">
+            <span class="card-meta">经典黄带</span>
+            <h3>黄带 · 纯色基础款</h3>
+            <p>最容易被记住的一条黄带。纯色黄带配以低饱和扣件，适合牛仔裤与棉质长裤，是黄带系列的入门首选。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="urban">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=700&q=80" alt="通勤黄带系列黄带腰带，搭配西装裤的细窄款式"></div>
+          <div class="card-body">
+            <span class="card-meta">通勤黄带</span>
+            <h3>黄带 · 细窄挺括款</h3>
+            <p>为正式场合准备的黄带。宽度收窄、边缘更硬挺，能在西装裤腰线上保持干净的直线，是黄带中最低调的一支。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="trip">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=80" alt="旅行黄带系列黄带织带，轻便可折叠的户外款式"></div>
+          <div class="card-body">
+            <span class="card-meta">旅行黄带</span>
+            <h3>黄带 · 轻量折叠款</h3>
+            <p>可卷起收纳的黄带，织带更薄、扣件更轻。适合旅行途中替换搭配，一条黄带切换多种造型。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="gift">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="黄带礼赠系列礼盒，内含黄带腰带与护理布"></div>
+          <div class="card-body">
+            <span class="card-meta">黄带礼赠</span>
+            <h3>黄带 · 礼盒装</h3>
+            <p>含一条黄带、一块护理布与使用手册。礼盒采用可回收纸材，适合作为送给注重细节的朋友的礼物。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="core">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80" alt="经典黄带系列双面用黄带腰带，正反两种配色"></div>
+          <div class="card-body">
+            <span class="card-meta">经典黄带</span>
+            <h3>黄带 · 双面配色款</h3>
+            <p>一条黄带两种表情。翻面即可在暖黄与深棕之间切换，是黄带系列里复购率较高的款式。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="urban">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=700&q=80" alt="通勤黄带系列黄带搭扣细节，哑光金属配件"></div>
+          <div class="card-body">
+            <span class="card-meta">通勤黄带</span>
+            <h3>黄带 · 哑光扣件款</h3>
+            <p>扣件做了磨砂处理，黄带整体视觉更收敛。搭配深色西裤时，黄带只露出一小段，分寸刚好。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="section" id="craft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">材质工艺</span>
+        <h2>一条黄带背后的四道工序</h2>
+        <p>黄带的耐用度来自工序之间的克制：不追求厚重，也不牺牲柔韧。以下四个环节，决定了一条黄带能否长期陪伴。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="黄带织带编织过程，黄带纹理细节"></div>
+          <div class="card-body">
+            <span class="card-meta">工序一 · 织</span>
+            <h3>黄带的织带密度</h3>
+            <p>黄带采用高密度平纹织法，经纬线交织更紧密，使用后不易出现松垮与毛边。黄带的表面保留细微纹理，让颜色在不同光线下有层次，而不是一整片死板的黄。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=800&q=80" alt="黄带扣件与黄带边缘收口细节特写"></div>
+          <div class="card-body">
+            <span class="card-meta">工序二 · 收</span>
+            <h3>黄带的边缘收口</h3>
+            <p>黄带两侧采用双道包边，把织带的断口完整包住。这个细节决定了黄带在反复穿脱、摩擦裤腰之后，是否还能保持平整。黄带的收口线颜色与主体一致，视觉上更完整。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=80" alt="黄带金属扣件的哑光表面处理"></div>
+          <div class="card-body">
+            <span class="card-meta">工序三 · 扣</span>
+            <h3>黄带的扣件重量</h3>
+            <p>黄带扣件经过多轮称重测试，最终落在既稳定又不坠手的区间。过重的扣件会让黄带在腰间滑动，过轻则缺少质感。黄带选择哑光表层，降低日常使用中的反光与指纹残留。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="黄带包装与护理布，黄带保养用品"></div>
+          <div class="card-body">
+            <span class="card-meta">工序四 · 护</span>
+            <h3>黄带的日常护理</h3>
+            <p>黄带不建议机洗。日常以微湿软布顺纹理擦拭，阴干后再收纳。若黄带出现轻微褶皱，可用低温蒸汽隔着布料轻熨。正确的护理能让黄带的颜色保持更久。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">搭配指南</span>
+        <h2>把黄带系进三种日常</h2>
+        <p>黄带的搭配难点不在颜色，而在露出的比例。下面三组场景建议，来自黄带团队与用户的长期反馈。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="黄带搭配场景">
+        <button class="tab active" data-tab="tab1" role="tab" aria-selected="true">通勤</button>
+        <button class="tab" data-tab="tab2" role="tab" aria-selected="false">周末</button>
+        <button class="tab" data-tab="tab3" role="tab" aria-selected="false">旅行</button>
+      </div>
+      <div class="panel-card tab-panel active" id="tab1" role="tabpanel">
+        <h3>通勤：黄带只露一指宽</h3>
+        <p>深色西裤配浅色衬衫时，黄带是全身唯一的高饱和点。建议选择细窄款黄带，系好后只露出扣件与一小段织带，既打破沉闷，又不至于抢走整体线条。外套若为深灰或藏青，黄带的暖调会显得更干净。</p>
+        <p>如果当天需要见客户，可以把黄带换成哑光扣件款，减少反光；如果是内部会议，纯色基础款黄带更松弛。黄带在通勤场景里的价值，是让正式穿搭保留一点个人气息。</p>
+      </div>
+      <div class="panel-card tab-panel" id="tab2" role="tabpanel">
+        <h3>周末：黄带可以松一点</h3>
+        <p>牛仔裤与白 T 的组合里，黄带不必系得太紧。让黄带自然垂下一小段，扣件偏向一侧，整体会更像随手一系。此时可以选择双面配色款，把深棕一面朝外，黄带就变成低调的过渡色。</p>
+        <p>周末出门常带外套，黄带也可以系在风衣外面作为腰线提示。注意风衣面料较软时，黄带不宜选过宽的款式，否则会压塌衣料。黄带的宽度与外套厚度保持协调，是周末搭配的关键。</p>
+      </div>
+      <div class="panel-card tab-panel" id="tab3" role="tabpanel">
+        <h3>旅行：一条黄带应对多套衣服</h3>
+        <p>旅行行李有限，黄带轻量折叠款更适合。它可以卷成小圈塞进侧袋，落地后搭配长裤或半裙都不突兀。浅色系穿搭时，黄带提供唯一的重色锚点；深色系穿搭时，黄带则成为整套造型的亮点。</p>
+        <p>如果行程包含户外路段，建议把黄带穿在裤腰内侧一侧收紧，避免长时间行走时滑落。黄带的轻量扣件在背包状态下也不会顶到腰背，这是旅行款黄带被反复推荐的原因。</p>
+      </div>
+      <div class="interact-bar">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这篇黄带指南 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏黄带指南</button>
+        <button class="act-btn" id="copyBtn">⧉ 复制黄带指南链接</button>
+        <button class="act-btn" id="shareBtn">↗ 分享黄带指南</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌札记</span>
+        <h2>黄带的近期动态与观察</h2>
+        <p>记录黄带产品迭代、用户反馈与搭配灵感。以下内容持续更新，搜索框可对标题与摘要进行前端筛选。</p>
+      </div>
+      <div id="journalList">
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=500&q=80" alt="黄带新款黄带腰带样衣拍摄">
+          <div>
+            <h3>黄带 2026 秋冬色板确定</h3>
+            <p>本季黄带在原有暖黄基础上增加两档明度，分别对应室内暖光与户外自然光。黄带的扣件同步调整为更细的哑光版本，整体视觉更轻。</p>
+            <span class="article-meta">2026 年 11 月 · 产品</span>
+          </div>
+        </article>
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=500&q=80" alt="黄带用户返图与黄带搭配记录">
+          <div>
+            <h3>用户返图里的黄带穿法</h3>
+            <p>过去一个月收到大量黄带返图，其中最常见的是把黄带系在长风衣外。黄带在柔软面料上留下的折痕自然，反而成为造型的一部分。</p>
+            <span class="article-meta">2026 年 10 月 · 社区</span>
+          </div>
+        </article>
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=500&q=80" alt="黄带织带材料检验环节">
+          <div>
+            <h3>黄带织带检测标准更新</h3>
+            <p>黄带新增两项耐久测试：反复穿脱与高温高湿环境存放。测试后黄带的颜色与边缘状态是本次更新的主要观察指标。</p>
+            <span class="article-meta">2026 年 9 月 · 工艺</span>
+          </div>
+        </article>
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=500&q=80" alt="黄带与不同裤装的搭配对比">
+          <div>
+            <h3>黄带宽度选择的三个判断</h3>
+            <p>看裤腰宽度、看上衣长度、看整体松紧。黄带并非越宽越有存在感，合适的黄带宽度应与你最常穿的那条裤子相匹配。</p>
+            <span class="article-meta">2026 年 8 月 · 指南</span>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;margin-top:1rem;font-weight:600;color:var(--primary-dark)">没有找到匹配的黄带内容，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="section">
+    <div class="container banner">
+      <div>
+        <h2>把黄带加入你的日常清单</h2>
+        <p>订阅黄带品牌通讯，获取黄带新品试穿、护理手册与搭配建议。我们只发送与黄带相关的内容，不做无关打扰。</p>
+      </div>
+      <button class="btn" id="subscribeBtn">订阅黄带通讯</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于黄带的高频问题</h2>
+        <p>整理了用户在选择与使用黄带时最常提出的问题，点击展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">黄带适合什么身材与穿法？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>黄带的适配性主要看宽度与长度。身形偏瘦的人可选细窄黄带，系在自然腰线位置；身形偏厚实的人可选稍宽的黄带，扣件居中更稳定。黄带支持长度调节，大多数穿法都能覆盖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">黄带会掉色吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>黄带采用固色工艺，正常使用与正确护理下不易明显掉色。建议避免长时间暴晒，擦拭时使用清水或中性清洁剂，不要用含漂白成分的清洁用品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">黄带可以机洗吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>不建议机洗。机洗容易让黄带的边缘收口受力变形。日常以微湿软布顺纹理擦拭，阴干后再收纳即可。若黄带沾到污渍，可局部轻擦后自然晾干。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">黄带礼盒适合送人吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>黄带礼盒内含黄带、护理布与使用手册，包装采用可回收纸材。适合送给重视细节的朋友或同事。如果不确定对方尺寸，黄带的可调节长度能覆盖大多数情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">黄带多久需要更换？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>黄带没有固定更换周期。若发现织带明显起毛、边缘开线或扣件松动，建议更换。日常正确护理下，黄带可以陪伴较长时间。黄带品牌也提供基础维护建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>黄带</h4>
+        <p>黄带品牌专注黄带腰带与配饰的设计与制作，以克制的工艺与清晰的配色，让黄带成为日常穿搭里可靠的一笔。黄带相信，好的配饰不需要大声说话。</p>
+      </div>
+      <div>
+        <h4>黄带系列</h4>
+        <ul>
+          <li><a href="#series">经典黄带</a></li>
+          <li><a href="#series">通勤黄带</a></li>
+          <li><a href="#series">旅行黄带</a></li>
+          <li><a href="#series">黄带礼赠</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#craft">材质工艺</a></li>
+          <li><a href="#guide">黄带搭配指南</a></li>
+          <li><a href="#faq">黄带常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#journal">黄带品牌札记</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#guide">黄带护理手册</a></li>
+          <li><a href="#faq">黄带订阅说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄带品牌 保留所有权利</span>
+      <span>黄带 · 以清晰的一笔，收束日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "黄带",
+  "alternateName": "黄带品牌",
+  "description": "黄带品牌专注黄带腰带与配饰的设计与制作，提供黄带系列、材质工艺说明与搭配指南。",
+  "url": "https://www.huangdai.example.com",
+  "logo": "https://www.huangdai.example.com/logo.png",
+  "slogan": "以清晰的一笔，收束日常",
+  "foundingDate": "2018",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"黄带适合什么身材与穿法？","acceptedAnswer":{"@type":"Answer","text":"黄带的适配性主要看宽度与长度，支持长度调节，大多数穿法都能覆盖。"}},
+    {"@type":"Question","name":"黄带会掉色吗？","acceptedAnswer":{"@type":"Answer","text":"黄带采用固色工艺，正常使用与正确护理下不易明显掉色。"}},
+    {"@type":"Question","name":"黄带可以机洗吗？","acceptedAnswer":{"@type":"Answer","text":"不建议机洗，日常以微湿软布顺纹理擦拭，阴干后收纳。"}},
+    {"@type":"Question","name":"黄带礼盒适合送人吗？","acceptedAnswer":{"@type":"Answer","text":"黄带礼盒内含黄带、护理布与使用手册，包装采用可回收纸材，适合送礼。"}},
+    {"@type":"Question","name":"黄带多久需要更换？","acceptedAnswer":{"@type":"Answer","text":"黄带没有固定更换周期，若织带起毛、边缘开线或扣件松动建议更换。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+  toggle.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileMenu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    });
+  });
+
+  /* 系列标签筛选 */
+  var chips = document.querySelectorAll('#seriesFilter .chip');
+  var cards = document.querySelectorAll('#seriesGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* 搭配指南 Tabs */
+  var tabs = document.querySelectorAll('.tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      document.querySelectorAll('.tab-panel').forEach(function(p){ p.classList.remove('active'); });
+      document.getElementById(tab.getAttribute('data-tab')).classList.add('active');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢黄带指南 ' : '♡ 喜欢这篇黄带指南 ';
+    toast(liked ? '已点赞黄带指南' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏黄带指南' : '☆ 收藏黄带指南';
+    toast(faved ? '已收藏，方便下次查看黄带指南' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('黄带指南链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('黄带指南链接已复制'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if (navigator.share){
+      navigator.share({ title: '黄带搭配指南', text: '分享一篇黄带搭配指南', url: location.href })
+        .then(function(){ toast('感谢分享黄带指南'); })
+        .catch(function(){});
+    } else {
+      toast('可复制链接后分享给朋友：黄带搭配指南');
+    }
+  });
+
+  /* 搜索过滤（黄带札记） */
+  var searchInput = document.getElementById('siteSearch');
+  var rows = document.querySelectorAll('#journalList .article-row');
+  var noResult = document.getElementById('noResult');
+  function doFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(row){
+      var text = row.textContent.toLowerCase();
+      var show = q === '' || text.indexOf(q) !== -1;
+      row.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.style.display = (q !== '' && visible === 0) ? 'block' : 'none';
+    if (q !== ''){
+      document.getElementById('journal').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+  searchInput.addEventListener('input', doFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); doFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    toast('已记录订阅意向，黄带通讯仅发送品牌相关内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
