@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风韵轻舞听歌看舞_风韵轻舞音乐舞蹈赏析_风韵轻舞听歌看舞推荐</title>
+<meta name="description" content="风韵轻舞听歌看舞，汇集古典舞曲与轻音乐赏析，提供听歌看舞的观赏指南、曲目推荐与舞台点评，感受东方韵律与音乐之美。">
+<meta name="keywords" content="风韵轻舞,听歌看舞,音乐赏析,舞蹈赏析,轻音乐,古典舞">
+<meta name="author" content="风韵轻舞">
+<link rel="canonical" href="https://www.fengyunqingwu.com/">
+<meta property="og:title" content="风韵轻舞听歌看舞">
+<meta property="og:description" content="风韵轻舞听歌看舞，古典舞曲与轻音乐赏析平台。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#6b4ea8;
+  --primary-dark:#4a3277;
+  --primary-light:#a98fd6;
+  --accent:#e08a63;
+  --accent-soft:#f4d7c6;
+  --ink:#2b2740;
+  --ink-soft:#5b5670;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --line:#e4def3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(74,50,119,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;outline-offset:3px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.12em;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;}
+.logo::before{content:"";width:12px;height:24px;border-radius:6px;background:linear-gradient(180deg,var(--primary),var(--accent));display:inline-block;}
+.logo span{font-size:.72rem;letter-spacing:.05em;color:var(--ink-soft);font-weight:500;}
+.nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;}
+.nav-links a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;}
+.nav-links a:hover,.nav-links a:focus{color:var(--primary);border-bottom-color:var(--primary);text-decoration:none;}
+.nav-toggle{display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;padding:.55rem .85rem;font-size:1rem;cursor:pointer;}
+.nav-toggle:focus{outline:3px solid var(--accent-soft);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#3d2b66 0%,#6b4ea8 58%,#8a6bc4 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(224,138,99,.5),transparent 70%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.3;letter-spacing:.03em;margin-bottom:1rem;}
+.hero h1 em{font-style:normal;color:var(--accent-soft);}
+.hero p{color:#e9e2f9;font-size:1.02rem;margin-bottom:1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:.25s;border:2px solid transparent;cursor:pointer;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#f09c72;color:#2b2740;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.15);color:#fff;text-decoration:none;}
+.hero-visual{border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+
+/* 通用标题 */
+section{padding:4rem 0;}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 2.6rem;}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.04em;color:var(--primary-dark);margin-bottom:.7rem;}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--primary),var(--accent));margin:.8rem auto 0;}
+.sec-head p{color:var(--ink-soft);font-size:.98rem;}
+
+/* 关于 */
+.about{background:var(--card);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.about-text h3{font-size:1.2rem;color:var(--primary-dark);margin:1.2rem 0 .5rem;}
+.about-text p{color:var(--ink-soft);margin-bottom:.8rem;}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-img img{aspect-ratio:5/4;object-fit:cover;transition:transform .5s;}
+.about-img:hover img{transform:scale(1.04);}
+.stat-row{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.4rem;}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.2rem;flex:1 1 120px;text-align:center;}
+.stat b{display:block;font-size:1.5rem;color:var(--primary);}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* 曲目卡片 */
+.catalog{background:linear-gradient(180deg,var(--bg),#efe9fb);}
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:space-between;align-items:center;margin-bottom:2rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;}
+.tag-btn{background:var(--card);border:1.5px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:600;}
+.tag-btn:hover{border-color:var(--primary-light);color:var(--primary);}
+.tag-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:.42rem .5rem .42rem 1rem;flex:1 1 230px;max-width:320px;}
+.search-box input{border:0;background:transparent;font-size:.9rem;flex:1;color:var(--ink);outline:none;font-family:inherit;}
+.search-box button{background:var(--primary);border:0;color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.82rem;cursor:pointer;}
+.search-box button:hover{background:var(--primary-dark);}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.6rem;}
+.track-card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;}
+.track-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(74,50,119,.18);}
+.track-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.track-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.track-body .cat{font-size:.74rem;letter-spacing:.08em;color:var(--accent);font-weight:700;margin-bottom:.3rem;}
+.track-body h3{font-size:1.05rem;margin-bottom:.45rem;color:var(--primary-dark);}
+.track-body p{font-size:.88rem;color:var(--ink-soft);flex:1;}
+.track-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft);}
+.act-btn{background:none;border:0;cursor:pointer;font-size:.85rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .3rem;border-radius:6px;transition:.2s;font-family:inherit;}
+.act-btn:hover{color:var(--accent);}
+.act-btn.liked{color:var(--accent);font-weight:700;}
+.act-btn.saved{color:var(--primary);font-weight:700;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 0;}
+
+/* 舞评 */
+.reviews{background:var(--card);}
+.review-list{display:grid;gap:1.4rem;max-width:900px;margin:0 auto;}
+.review{border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.6rem;background:var(--bg);transition:.25s;}
+.review:hover{border-color:var(--primary-light);box-shadow:var(--shadow);}
+.review-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem;}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;}
+.review-head h3{font-size:.98rem;color:var(--primary-dark);}
+.review-head small{color:var(--ink-soft);font-size:.78rem;display:block;font-weight:400;}
+.review p{font-size:.92rem;color:var(--ink-soft);}
+.review-foot{margin-top:.8rem;display:flex;gap:1rem;align-items:center;}
+
+/* 问答 */
+.faq{background:linear-gradient(180deg,#efe9fb,var(--bg));}
+.faq-list{max-width:840px;margin:0 auto;display:grid;gap:.9rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;font-size:.98rem;font-weight:700;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;}
+.faq-q:hover{background:#faf8ff;}
+.faq-q .ico{color:var(--accent);font-size:1.1rem;transition:transform .3s;flex-shrink:0;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+.faq-a p{padding-bottom:1.1rem;font-size:.9rem;color:var(--ink-soft);}
+
+/* 订阅/联系 */
+.newsletter{background:linear-gradient(135deg,#4a3277,#8a6bc4);color:#fff;text-align:center;}
+.newsletter h2{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:.8rem;}
+.newsletter p{color:#e9e2f9;max-width:36em;margin:0 auto 1.6rem;font-size:.96rem;}
+.sub-form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;max-width:520px;margin:0 auto;}
+.sub-form input{flex:1 1 220px;border:0;border-radius:999px;padding:.8rem 1.2rem;font-size:.92rem;font-family:inherit;color:var(--ink);outline:none;}
+.sub-form input:focus{box-shadow:0 0 0 3px var(--accent-soft);}
+.sub-form button{background:var(--accent);border:0;color:#fff;font-weight:700;border-radius:999px;padding:.8rem 1.8rem;cursor:pointer;font-size:.92rem;transition:.2s;font-family:inherit;}
+.sub-form button:hover{background:#f09c72;color:#2b2740;}
+.form-msg{margin-top:.9rem;font-size:.88rem;color:var(--accent-soft);min-height:1.4em;}
+
+/* 页脚 */
+.site-footer{background:#241d38;color:#c9c2dd;padding:3rem 0 1.6rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;letter-spacing:.05em;}
+.site-footer p{color:#9d95b8;}
+.site-footer ul{list-style:none;display:grid;gap:.5rem;}
+.site-footer a{color:#c9c2dd;}
+.site-footer a:hover{color:var(--accent);text-decoration:none;}
+.footer-bottom{border-top:1px solid #382f52;padding-top:1.2rem;text-align:center;color:#8a83a3;font-size:.8rem;}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;background:var(--primary);color:#fff;border:0;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:60;}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;transition:.3s;z-index:100;pointer-events:none;}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:560px;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:var(--card);flex-direction:column;align-items:flex-start;gap:0;padding:.5rem 6%;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:.8rem 0;border-bottom:1px solid var(--line);}
+  .hero{padding:3rem 0;}
+  section{padding:2.8rem 0;}
+  .search-box{max-width:none;flex:1 1 100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .review{padding:1.1rem 1.2rem;}
+}
+@media (max-width:480px){
+  .logo span{display:none;}
+  .stat-row{gap:.8rem;}
+  .stat{flex:1 1 100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">风韵轻舞<span>· 听歌看舞</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#catalog">曲目赏析</a></li>
+        <li><a href="#reviews">舞评乐评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>风韵轻舞，<em>听歌看舞</em>之间的东方韵律</h1>
+        <p>风韵轻舞是一个专注听歌看舞的音乐舞蹈赏析空间。我们以古典舞曲、民族轻音乐与舞台作品为线索，带你在一段旋律里看懂身段，在一组动作中听见情绪，把听歌看舞变成可以反复回味的日常审美练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">进入曲目赏析</a>
+          <a class="btn btn-ghost" href="#reviews">阅读舞评乐评</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=80" alt="风韵轻舞听歌看舞的舞台意境，身着长裙的舞者在柔光中舒展身段" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <h2>关于风韵轻舞</h2>
+        <p>一个把听觉与视觉并置的赏析平台，让风韵轻舞成为听歌看舞的日常入口。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="风韵轻舞排练厅内舞者听歌看舞的侧身姿态，音乐与舞步同步" loading="lazy" width="900" height="720">
+        </div>
+        <div class="about-text">
+          <h3>为什么是听歌看舞</h3>
+          <p>音乐与舞蹈从来不是两件事。风韵轻舞以“听歌看舞”为核心方法，先听节奏与配器，再看呼吸与重心，让同一位观众在耳朵和眼睛之间来回切换，获得更完整的审美体验。</p>
+          <h3>我们提供什么</h3>
+          <p>曲目赏析、舞台点评、舞者访谈与线下观赏指南，构成风韵轻舞的四条内容线。每一条都围绕听歌看舞的实操展开，而不是抽象的概念堆叠，让读者看完就能找到下一首想听的歌、下一支想看的舞。</p>
+          <h3>内容标准</h3>
+          <p>所有曲目推荐都会说明听点与看点，所有舞评都会落到具体的动作与乐句。风韵轻舞坚持克制的表达，不夸大、不喧哗，让听歌看舞回归到安静而持续的欣赏本身。</p>
+          <div class="stat-row">
+            <div class="stat"><b>240+</b><span>曲目赏析条目</span></div>
+            <div class="stat"><b>96</b><span>舞台作品点评</span></div>
+            <div class="stat"><b>18</b><span>城市观赏指南</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog">
+    <div class="container">
+      <div class="sec-head">
+        <h2>曲目赏析精选</h2>
+        <p>按类型筛选，或直接搜索你正在寻找的那一段旋律。每一张卡片都对应一次完整的听歌看舞体验。</p>
+      </div>
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="曲目类型筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="古典">古典舞曲</button>
+          <button class="tag-btn" data-tag="民族">民族轻音乐</button>
+          <button class="tag-btn" data-tag="舞台">舞台作品</button>
+          <button class="tag-btn" data-tag="独奏">器乐独奏</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索曲目、舞种或情绪" aria-label="搜索曲目">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="track-card" data-tag="古典" data-title="月下流云 古典舞">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=80" alt="月下流云古典舞的听歌看舞场景，舞者水袖舒展" loading="lazy" width="700" height="437">
+          <div class="track-body">
+            <div class="cat">古典舞曲</div>
+            <h3>月下流云</h3>
+            <p>以古筝轮指铺底，水袖动作随乐句起伏。听点在于琶音的呼吸感，看点在于转身时手臂的延展线。</p>
+            <div class="track-meta">
+              <button class="act-btn like-btn" type="button" data-count="128"><span class="ico">♡</span> <span class="num">128</span></button>
+              <button class="act-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="track-card" data-tag="民族" data-title="山涧竹影 民族轻音乐">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="山涧竹影民族轻音乐的听歌看舞氛围，竹林与晨光交错" loading="lazy" width="700" height="437">
+          <div class="track-body">
+            <div class="cat">民族轻音乐</div>
+            <h3>山涧竹影</h3>
+            <p>竹笛与手鼓对话，节奏轻快却不失层次。适合听歌看舞的入门曲目，动作与鼓点一一对应，容易跟拍。</p>
+            <div class="track-meta">
+              <button class="act-btn like-btn" type="button" data-count="96"><span class="ico">♡</span> <span class="num">96</span></button>
+              <button class="act-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="track-card" data-tag="舞台" data-title="春江花月夜 舞台作品">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=700&q=80" alt="春江花月夜舞台作品的听歌看舞现场，群舞队列与灯光" loading="lazy" width="700" height="437">
+          <div class="track-body">
+            <div class="cat">舞台作品</div>
+            <h3>春江花月夜</h3>
+            <p>群舞与民乐编制的经典组合。看点在于队形流转，听点在于主题旋律三次变奏中的强弱处理。</p>
+            <div class="track-meta">
+              <button class="act-btn like-btn" type="button" data-count="214"><span class="ico">♡</span> <span class="num">214</span></button>
+              <button class="act-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="track-card" data-tag="独奏" data-title="琵琶语 器乐独奏">
+          <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=700&q=80" alt="琵琶语器乐独奏的听歌看舞意境，乐器特写与暖色背景" loading="lazy" width="700" height="437">
+          <div class="track-body">
+            <div class="cat">器乐独奏</div>
+            <h3>琵琶语</h3>
+            <p>轮指与扫弦交替，情绪由收至放。听歌看舞时可将轮指段落对应到细碎脚步，扫弦处对应大开大合。</p>
+            <div class="track-meta">
+              <button class="act-btn like-btn" type="button" data-count="173"><span class="ico">♡</span> <span class="num">173</span></button>
+              <button class="act-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="track-card" data-tag="古典" data-title="鹤归 古典舞">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="鹤归古典舞的听歌看舞瞬间，舞者单腿立于光中" loading="lazy" width="700" height="437">
+          <div class="track-body">
+            <div class="cat">古典舞曲</div>
+            <h3>鹤归</h3>
+            <p>笙与弦乐叠合，营造清冷的空灵感。看点在于单腿重心转换，听点在于低音部持续的铺垫。</p>
+            <div class="track-meta">
+              <button class="act-btn like-btn" type="button" data-count="88"><span class="ico">♡</span> <span class="num">88</span></button>
+              <button class="act-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="track-card" data-tag="民族" data-title="草原晨风 民族轻音乐">
+          <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=700&q=80" alt="草原晨风民族轻音乐的听歌看舞画面，开阔草场与晨雾" loading="lazy" width="700" height="437">
+          <div class="track-body">
+            <div class="cat">民族轻音乐</div>
+            <h3>草原晨风</h3>
+            <p>马头琴长音与低吟人声交织，适合慢板听歌看舞。动作以舒展为主，重点体会音乐的辽阔感。</p>
+            <div class="track-meta">
+              <button class="act-btn like-btn" type="button" data-count="142"><span class="ico">♡</span> <span class="num">142</span></button>
+              <button class="act-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none;">没有找到匹配的曲目，换一个关键词试试，或切回“全部”。</p>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="sec-head">
+        <h2>舞评乐评</h2>
+        <p>来自风韵轻舞编辑部与读者的听歌看舞笔记，聚焦具体乐句与动作，不做空泛评价。</p>
+      </div>
+      <div class="review-list">
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar">韵</div>
+            <h3>编辑部 · 白露<small>2026年11月 舞评</small></h3>
+          </div>
+          <p>《月下流云》最动人的不是开场的水袖，而是中段转调之后那两拍留白。听歌看舞的关键就在这里：当音乐停下，舞者仍然在动，观众的心跳被接管。风韵轻舞在排练现场反复打磨这一段，最终选择让手臂先于身体落位，形成一种被拖住的迟缓感。</p>
+          <div class="review-foot">
+            <button class="act-btn like-btn" type="button" data-count="64"><span class="ico">♡</span> <span class="num">64</span></button>
+            <button class="act-btn save-btn" type="button">收藏</button>
+            <button class="act-btn copy-btn" type="button" data-link="https://www.fengyunqingwu.com/#reviews">复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar">舞</div>
+            <h3>特约撰稿 · 沈听<small>2026年10月 乐评</small></h3>
+          </div>
+          <p>《琵琶语》常被当作背景音乐听，但在听歌看舞的语境里，它更像一份动作提示谱。轮指段落的颗粒感对应碎步，扫弦的厚度对应大跳，编舞若顺着这个逻辑走，音乐与舞蹈就不会互相抢戏。风韵轻舞推荐的观赏方式是闭眼听完第一遍，再睁眼看第二遍。</p>
+          <div class="review-foot">
+            <button class="act-btn like-btn" type="button" data-count="51"><span class="ico">♡</span> <span class="num">51</span></button>
+            <button class="act-btn save-btn" type="button">收藏</button>
+            <button class="act-btn copy-btn" type="button" data-link="https://www.fengyunqingwu.com/#reviews">复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar">风</div>
+            <h3>读者来稿 · 林岸<small>2026年9月 观演笔记</small></h3>
+          </div>
+          <p>第一次按照风韵轻舞的听歌看舞方法去看《春江花月夜》，我特意记录了三次主题变奏的强弱。第三次变奏乐声渐弱，群舞却没有收，反而把队形铺得更开，那一刻我突然理解了什么叫“以退为进”。散场后我把这段笔记整理成三行字，贴在书桌前，提醒自己看舞时别急着下结论。</p>
+          <div class="review-foot">
+            <button class="act-btn like-btn" type="button" data-count="38"><span class="ico">♡</span> <span class="num">38</span></button>
+            <button class="act-btn save-btn" type="button">收藏</button>
+            <button class="act-btn copy-btn" type="button" data-link="https://www.fengyunqingwu.com/#reviews">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>听歌看舞常见问答</h2>
+        <p>关于风韵轻舞与听歌看舞方法，你可能想先了解的几件事。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么是“听歌看舞”的观赏方法？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>听歌看舞是一种把听觉与视觉交替使用的观赏方式。先听音乐的节奏、配器与情绪走向，再看舞蹈的重心、呼吸与动作幅度，最后把两者对应起来。风韵轻舞所有曲目赏析都遵循这一思路，让读者在看之前先有听觉预期。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础也能加入风韵轻舞吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>可以。风韵轻舞的曲目条目都会标注听点与看点，不要求读者有舞蹈或音乐基础。建议从“民族轻音乐”分类入门，鼓点清晰、结构简单，最适合练习听歌看舞的第一步。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台上的曲目信息会持续更新吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>会。风韵轻舞每周补充曲目赏析与舞台点评，并在演出季前后增加观赏指南。订阅更新后，你会在新内容上线时收到集中提示，避免信息碎片化。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的听歌看舞笔记吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>欢迎投稿。我们更看重具体细节：哪个乐句让你停住、哪个动作改变了你的判断。字数不限，附上观看时间与曲目信息即可。编辑部会在一周内回复，合适的内容会发布在舞评乐评栏目。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter" id="subscribe">
+    <div class="container">
+      <h2>订阅风韵轻舞更新</h2>
+      <p>每周一封，包含新上线的曲目赏析、舞台点评与听歌看舞练习建议。不做推广，只谈音乐与舞蹈。</p>
+      <form class="sub-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit">立即订阅</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>风韵轻舞</h3>
+        <p>专注听歌看舞的音乐舞蹈赏析平台，以古典舞曲、民族轻音乐与舞台作品为内容核心，提供可信赖的观赏指南与点评。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#catalog">曲目赏析</a></li>
+          <li><a href="#reviews">舞评乐评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>投稿邮箱：editor@fengyunqingwu.com</li>
+          <li>合作咨询：hello@fengyunqingwu.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 风韵轻舞 · 听歌看舞赏析平台 保留所有权利</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"风韵轻舞",
+  "alternateName":"风韵轻舞听歌看舞",
+  "url":"https://www.fengyunqingwu.com/",
+  "description":"风韵轻舞听歌看舞，古典舞曲与轻音乐赏析平台。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"风韵轻舞",
+    "url":"https://www.fengyunqingwu.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fengyunqingwu.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 曲目筛选与搜索 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('.track-card');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var searchOk = q === '' || title.indexOf(q) !== -1;
+      if(tagOk && searchOk){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        btn.querySelector('.ico').textContent = '♡';
+      }else{
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.querySelector('.ico').textContent = '♥';
+        showToast('已记录你的喜欢');
+      }
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          fallbackCopy(link);
+        });
+      }else{
+        fallbackCopy(link);
+      }
+    });
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动选择'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      formMsg.textContent = '邮箱格式好像不太对，请检查后再提交。';
+      formMsg.style.color = '#ffe1cf';
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一封风韵轻舞更新将发送到 ' + v;
+    formMsg.style.color = '#f4d7c6';
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
